@@ -1,0 +1,1 @@
+screen = pygame.display.set_mode((COLS * cw, rows * ch))
